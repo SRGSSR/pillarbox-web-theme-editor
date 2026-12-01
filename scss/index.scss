@@ -1,12 +1,14 @@
 @use "../src/components/material-symbols" as ms;
+
 @import "../node_modules/videojs-font/css/videojs-icons.css";
 
 @font-face {
-  font-weight: 400;
   font-family: 'Material Symbols Outlined';
+  font-weight: 400;
   font-style: normal;
-  src: url('/fonts/material-symbols-outlined.woff2') format('woff2');
+
   font-display: block;
+  src: url('/fonts/material-symbols-outlined.woff2') format('woff2');
 }
 
 .material-symbols-outlined {
@@ -20,16 +22,6 @@
 }
 
 :root {
-  color: var(--app-color);
-  font-weight: 400;
-  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  background-color: var(--app-background-color);
-  font-synthesis: none;
-  text-rendering: optimizelegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-
   --pbte-bg-0: #17191d;
   --pbte-bg-1: #1e2126;
   --pbte-bg-2: #282c33;
@@ -44,6 +36,18 @@
   --size-4: 1rem;
   --app-background-color: var(--pbte-bg-0);
   --app-color: var(--pbte-text);
+
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-weight: 400;
+  font-synthesis: none;
+  line-height: 1.5;
+  color: var(--app-color);
+  text-rendering: optimizelegibility;
+
+  background-color: var(--app-background-color);
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 html,
@@ -55,9 +59,9 @@ body {
 }
 
 body {
+  overflow: hidden;
   display: flex;
   flex-direction: column;
-  overflow: hidden;
 }
 
 .toolbar {
@@ -65,10 +69,12 @@ body {
   flex-shrink: 0;
   gap: var(--size-4);
   align-items: center;
+
   height: 48px;
   padding: 0 var(--size-4);
-  background: var(--pbte-bg-1);
   border-bottom: 1px solid var(--pbte-border);
+
+  background: var(--pbte-bg-1);
 }
 
 .toolbar-brand {
@@ -83,8 +89,8 @@ body {
 
 .toolbar-brand h1 {
   margin: 0;
-  font-weight: 600;
   font-size: 1rem;
+  font-weight: 600;
   white-space: nowrap;
 }
 
@@ -119,17 +125,19 @@ body {
 }
 
 #workbench {
+  overflow: hidden;
   display: flex;
   flex: 1;
-  overflow: hidden;
 }
 
 #sidebar {
+  overflow: auto;
   display: flex;
   flex: 0 0 240px;
-  overflow: auto;
-  background: var(--pbte-bg-1);
+
   border-right: 1px solid var(--pbte-border);
+
+  background: var(--pbte-bg-1);
 }
 
 #sidebar.collapsed {
@@ -142,9 +150,9 @@ body {
 }
 
 preview-box, css-editor {
+  overflow: hidden;
   display: flex;
   flex: 1;
-  overflow: hidden;
 }
 
 #editor-pane.empty css-editor,
@@ -157,6 +165,7 @@ preview-box, css-editor {
   flex: 1;
   align-items: center;
   justify-content: center;
+
   color: var(--pbte-text-muted);
 }
 
@@ -178,14 +187,18 @@ preview-box, css-editor {
 }
 
 .pbte-btn, .pbte-alert-btn {
+  cursor: pointer;
+
   padding: 0.35em 0.75em;
-  color: var(--pbte-text);
-  font-size: 0.85em;
-  font-family: inherit;
-  background: var(--pbte-bg-2);
   border: 1px solid var(--pbte-border);
   border-radius: var(--pbte-radius-s);
-  cursor: pointer;
+
+  font-family: inherit;
+  font-size: 0.85em;
+  color: var(--pbte-text);
+
+  background: var(--pbte-bg-2);
+
   transition: background-color 0.15s ease, border-color 0.15s ease;
 }
 
@@ -198,24 +211,28 @@ preview-box, css-editor {
 }
 
 .pbte-btn.alert:hover {
+  border-color: var(--pbte-danger);
   color: var(--pbte-text);
   background: var(--pbte-danger);
-  border-color: var(--pbte-danger);
 }
 
 .pbte-icon-btn {
+  cursor: pointer;
+
   display: inline-flex;
   align-items: center;
   justify-content: center;
+
   width: 2em;
   height: 2em;
   padding: 0;
-  color: var(--pbte-text-muted);
-  font-size: 1em;
-  background: transparent;
   border: none;
   border-radius: var(--pbte-radius-s);
-  cursor: pointer;
+
+  font-size: 1em;
+  color: var(--pbte-text-muted);
+
+  background: transparent;
 }
 
 .pbte-icon-btn:hover {
@@ -230,10 +247,12 @@ preview-box, css-editor {
 input {
   margin: 0;
   padding: 0.5em 0.2em;
-  color: var(--app-color);
-  font-size: var(--size-3);
-  background-color: var(--app-background-color);
   border: none;
+
+  font-size: var(--size-3);
+  color: var(--app-color);
+
+  background-color: var(--app-background-color);
   outline: none;
 }
 

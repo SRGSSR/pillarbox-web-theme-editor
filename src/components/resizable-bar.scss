@@ -9,6 +9,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
+
   height: 100%;
   margin-inline: var(--resizable-bar-margin-inline);
 }
@@ -21,11 +22,13 @@
 }
 
 [part="resizer"] {
+  cursor: ew-resize;
+
   width: var(--resizable-bar-resizer-width);
   height: var(--resizable-bar-resizer-height);
-  background-color: var(--resizable-bar-resizer-bg-color);
   border-radius: var(--resizable-bar-resizer-border-radius);
-  cursor: ew-resize;
+
+  background-color: var(--resizable-bar-resizer-bg-color);
 }
 
 [part="resizer"]:hover {
@@ -33,7 +36,7 @@
 }
 
 :host([orientation="vertical"]) [part="resizer"] {
+  cursor: ns-resize;
   width: var(--resizable-bar-resizer-height);
   height: var(--resizable-bar-resizer-width);
-  cursor: ns-resize;
 }
