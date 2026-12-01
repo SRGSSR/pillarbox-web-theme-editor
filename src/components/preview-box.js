@@ -31,9 +31,9 @@ class PreviewBox extends LitElement {
     @layer defaults {
       #preview-player {
         position: relative;
+        overflow: hidden;
         width: 100%;
         height: 100%;
-        overflow: hidden;
       }
     }
   `;

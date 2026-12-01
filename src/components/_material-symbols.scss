@@ -6,17 +6,19 @@
  * with the glyph name as the content/text (rendered via ligatures).
  */
 @mixin material-symbols {
+  direction: ltr;
   display: inline-block;
-  font-weight: normal;
-  font-size: 24px;
+
   font-family: 'Material Symbols Outlined', serif;
+  font-size: 24px;
+  font-feature-settings: 'liga';
+  font-weight: normal;
   font-style: normal;
   line-height: 1;
-  direction: ltr;
-  letter-spacing: normal;
-  white-space: nowrap;
   text-transform: none;
+  letter-spacing: normal;
   overflow-wrap: normal;
-  font-feature-settings: 'liga';
+  white-space: nowrap;
+
   -webkit-font-smoothing: antialiased;
 }

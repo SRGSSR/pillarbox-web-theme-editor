@@ -16,13 +16,16 @@
 }
 
 dialog {
+  overflow: visible;
+
   max-width: var(--dialog-max-width);
   padding: var(--dialog-padding);
-  overflow: visible;
-  color: var(--dialog-color);
-  background-color: var(--dialog-background-color);
   border: var(--dialog-border);
   border-radius: var(--dialog-border-radius);
+
+  color: var(--dialog-color);
+
+  background-color: var(--dialog-background-color);
 }
 
 dialog::backdrop {
@@ -50,15 +53,19 @@ dialog::backdrop {
 }
 
 [part~="button"] {
+  cursor: pointer;
+
   padding: 0.5em 0.9em;
-  color: var(--button-color);
-  font-weight: 500;
-  font-size: 0.95em;
-  font-family: inherit;
-  background-color: transparent;
   border: none;
   border-radius: var(--button-border-radius);
-  cursor: pointer;
+
+  font-family: inherit;
+  font-size: 0.95em;
+  font-weight: 500;
+  color: var(--button-color);
+
+  background-color: transparent;
+
   transition-timing-function: ease;
   transition-duration: 0.3s;
   transition-property: color, background-color;

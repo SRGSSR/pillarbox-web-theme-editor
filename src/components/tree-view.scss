@@ -29,8 +29,8 @@
 }
 
 [part~="item"] {
-  line-height: calc(var(--tree-icon-size) * 2);
   cursor: pointer;
+  line-height: calc(var(--tree-icon-size) * 2);
 }
 
 [part~="item"] > [part~="root"] {
@@ -44,12 +44,16 @@
 [part~="item-name"]::before {
   @include ms.material-symbols;
 
-  flex-shrink: 0;
-  margin-right: 0.4em;
-  font-size: calc(var(--tree-icon-size) * 1.25);
-  font-family: var(--tree-icon-font), serif;
-  opacity: 0.75;
   content: var(--tree-file-icon);
+
+  flex-shrink: 0;
+
+  margin-right: 0.4em;
+
+  font-family: var(--tree-icon-font), serif;
+  font-size: calc(var(--tree-icon-size) * 1.25);
+
+  opacity: 0.75;
 }
 
 [part~="item"][part~="folder"] > [part~="item-name"]::before {
@@ -81,13 +85,16 @@
 
 /* A dot flagging items (and the folders holding them) that fail to compile */
 [part~="item"][part~="error"] > [part~="item-name"]::after {
+  content: '';
+
   flex-shrink: 0;
+
   width: 0.5em;
   height: 0.5em;
   margin-left: 0.4em;
-  background: var(--tree-error-color);
   border-radius: 50%;
-  content: '';
+
+  background: var(--tree-error-color);
 }
 
 [part~="item"][part~="selected"] > [part~="item-name"] {

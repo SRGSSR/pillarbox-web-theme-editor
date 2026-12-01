@@ -1,9 +1,9 @@
 :host {
+  --left-panel-width: 50%;
+
   display: flex;
   width: 100%;
   height: 100%;
-
-  --left-panel-width: 50%;
 }
 
 :host([orientation="vertical"]) {
@@ -11,9 +11,9 @@
 }
 
 ::slotted([slot="left"]), ::slotted([slot="right"]) {
+  overflow: auto;
   display: flex;
   flex-direction: column;
-  overflow: auto;
 }
 
 ::slotted([slot="left"]) {
